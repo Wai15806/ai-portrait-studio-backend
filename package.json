@@ -1,0 +1,12 @@
+{
+  "name": "ai-portrait-studio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^6.0.0"
+  }
+}
